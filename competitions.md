@@ -29,3 +29,6 @@
 
 ## 2026-08-18
 -Submitted LSE Generate Innovation Challenge (LGIC) – Regional Round. <img width="879" height="167" alt="Screenshot 2026-08-18 at 10 03 43 PM" src="https://github.com/user-attachments/assets/a3fc7eb3-302b-43f3-8a62-ecbaa1cf1bc8" />
+
+## 2026-11-25
+- WON Tin Computer Growth Plan at DSH Hacks V2 for Honest Coder!  <img width="1368" height="685" alt="Screenshot 2026-11-26 at 11 11 05 PM" src="https://github.com/user-attachments/assets/9e3a64bc-de24-4d15-bfd1-b941b78f2c81" />
